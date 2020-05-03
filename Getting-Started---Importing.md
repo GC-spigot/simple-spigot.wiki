@@ -1,5 +1,7 @@
 # Getting Started - Importing
 
+To add simple-spigot, simply add the following into your pom.xml or build.gradle depending on the software you use. You can also find examples for other software at [JitPack](https://jitpack.io/#Hyfe-JavaDebug/simple-spigot).
+
 > Adding with Maven:
 ```xml
 <repositories>
